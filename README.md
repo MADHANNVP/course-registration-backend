@@ -13,9 +13,6 @@ A Spring Boot application for managing courses and student enrollments.
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-[Live Application](YOUR_VERCEL_URL) •
-[Frontend Repository](YOUR_FRONTEND_GITHUB_URL) •
-[Backend API](YOUR_RENDER_URL)
 
 </div>
 
